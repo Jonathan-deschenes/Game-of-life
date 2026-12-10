@@ -1,0 +1,6 @@
+{
+	"image": "mcr.microsoft.com/devcontainers/python:3.13",
+	"containerEnv": { "DISPLAY": ":0" },
+	"mounts": ["source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind"],
+	"postCreateCommand": "pip install --user -r requirements.txt"
+}
